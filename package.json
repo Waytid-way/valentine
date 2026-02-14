@@ -1,0 +1,19 @@
+{
+  "name": "valentine-quiz-app",
+  "version": "1.0.0",
+  "description": "AI-driven Interactive Quiz WebApp for Couples",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "keywords": ["quiz", "valentine", "couples", "ai", "kimi"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
